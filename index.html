@@ -230,10 +230,18 @@
     <div class="sellers-grid">
       <div class="card reveal">
         <h3 class="card-title">¿Aún no eres vendedor?</h3>
-        <p class="muted">Escríbenos por WhatsApp y te damos de alta. Recibirás tu código y tu link personal: cada boleto que vendas queda a tu nombre.</p>
-        <div class="btn-col">
-          <a class="btn" id="btnRegistro" href="#" target="_blank" rel="noopener">Registrarme como vendedor</a>
-        </div>
+        <p class="muted">Llena tus datos y en cuanto te aprobemos te llega por correo tu código y tu link personal: cada boleto que vendas queda a tu nombre.</p>
+        <form id="vendForm" novalidate>
+          <div class="field"><label for="vNombre">Nombre completo</label><input id="vNombre" autocomplete="name" placeholder="Nombre y apellido"></div>
+          <div class="field"><label for="vTel">Celular (10 dígitos)</label><input id="vTel" type="tel" inputmode="numeric" autocomplete="tel" placeholder="55 1234 5678"></div>
+          <div class="field"><label for="vCorreo">Correo</label><input id="vCorreo" type="email" inputmode="email" autocomplete="email" placeholder="tu@correo.com"></div>
+          <input id="vHp" type="text" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+          <div class="btn-col" style="margin-top:6px">
+            <button class="btn" id="vBtn" type="submit">Quiero ser vendedor</button>
+            <a class="text-link small" id="btnRegistro" href="#" target="_blank" rel="noopener">¿Dudas? Escríbenos por WhatsApp</a>
+          </div>
+          <p class="muted small" id="vMsg" role="status"></p>
+        </form>
       </div>
 
       <div class="card reveal">
@@ -257,6 +265,25 @@
           </div>
         </div>
       </div>
+    </div>
+
+    <div class="card reveal premios-card">
+      <p class="label">Premios para vendedores</p>
+      <h3 class="card-title">Además del Mazda, gana por cada meta</h3>
+      <p class="muted">Para vendedores de todas las edades, hayan comprado o no. Escoge el premio de tu meta más alta.</p>
+      <div class="premios-tabla" role="table">
+        <div class="pr-row pr-head" role="row"><span role="columnheader">Boletos</span><span role="columnheader">Opción 1</span><span role="columnheader">Opción 2</span></div>
+        <div class="pr-row" role="row"><b role="cell">5</b><span role="cell">AirPods 4</span><span role="cell">Tarjeta de regalo Liverpool de $3,000</span></div>
+        <div class="pr-row" role="row"><b role="cell">10</b><span role="cell">Dron DJI Mini 4K</span><span role="cell">Apple Watch SE o batidora KitchenAid</span></div>
+        <div class="pr-row" role="row"><b role="cell">15</b><span role="cell">Xbox Series S</span><span role="cell">Secadora Dyson o tarjeta Liverpool de $10,000</span></div>
+        <div class="pr-row" role="row"><b role="cell">20</b><span role="cell">PS5 Digital o Nintendo Switch 2</span><span role="cell">iPad</span></div>
+        <div class="pr-row" role="row"><b role="cell">50</b><span role="cell">iPhone o Galaxy Fold</span><span role="cell">Boleto de avión a Israel o MacBook Air</span></div>
+      </div>
+      <ul class="premios-reglas muted small">
+        <li>Solo cuentan los boletos liquidados antes del sorteo.</li>
+        <li>Un solo premio por vendedor: el de la meta más alta que alcances. No se suman.</li>
+        <li>Los premios se entregan después del sorteo y no se cambian por efectivo.</li>
+      </ul>
     </div>
 
     <div class="posters reveal">
@@ -285,6 +312,7 @@
         <li><svg class="ic" viewBox="0 0 48 48"><use href="#i-user"/></svg><span>Máximo <b>50</b> boletos por vendedor.</span></li>
         <li><svg class="ic" viewBox="0 0 48 48"><use href="#i-lock"/></svg><span>El boleto ganador deberá estar <b>liquidado</b> para reclamar el premio.</span></li>
         <li><svg class="ic" viewBox="0 0 48 48"><use href="#i-shield"/></svg><span>El vendedor ganador deberá tener su propio boleto <b>liquidado</b> para recibir el segundo Mazda 2.</span></li>
+        <li><svg class="ic" viewBox="0 0 48 48"><use href="#i-user"/></svg><span>Si quien compró y quien vendió el boleto ganador son la <b>misma persona</b>, recibe un solo Mazda 2.</span></li>
         <li><svg class="ic" viewBox="0 0 48 48"><use href="#i-cal"/></svg><span>Sorteo: <b>10 de diciembre de 2026</b>.</span></li>
       </ul>
       <a class="text-link" id="basesLink" href="#" target="_blank" rel="noopener" hidden>Leer bases completas →</a>
@@ -333,7 +361,7 @@
 
 <script src="config.js"></script>
 <script src="i18n.js"></script>
-<script src="app.js?v=20261126b"></script>
+<script src="app.js?v=20261128"></script>
 <script src="whatsapp-chat.js"></script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "56f4555a49fc4941a8de00b88203edea"}'></script><!-- End Cloudflare Web Analytics -->
 </body>

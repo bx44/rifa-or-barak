@@ -402,6 +402,32 @@
   setInterval(() => { if (!document.hidden) cargarMuro(); }, 30000);
   document.addEventListener('visibilitychange', () => { if (!document.hidden) cargarMuro(); });
 
+  /* ---------- "Quiero ser vendedor" ---------- */
+  const vForm = $('vendForm');
+  if (vForm) vForm.addEventListener('submit', async (ev) => {
+    ev.preventDefault();
+    const vMsg = $('vMsg'), vBtn = $('vBtn');
+    const d = { accion: 'web_vendedor', nombre: $('vNombre').value.trim(), telefono: $('vTel').value.replace(/[^\d+]/g, ''), correo: $('vCorreo').value.trim(), web_hp: $('vHp').value };
+    const bad = [];
+    if (d.nombre.length < 3) bad.push('vNombre');
+    if (d.telefono.replace(/\D/g, '').length < 10) bad.push('vTel');
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(d.correo)) bad.push('vCorreo');
+    ['vNombre', 'vTel', 'vCorreo'].forEach((id) => $(id).classList.toggle('err', bad.includes(id)));
+    if (bad.length) { vMsg.textContent = T('Revisa los campos marcados.'); return; }
+    vBtn.disabled = true; vMsg.textContent = T('Enviando…');
+    try {
+      const r = await apiPost(d);
+      if (!r.ok) throw new Error(r.error || T('Ocurrió un error. Intenta de nuevo.'));
+      vMsg.textContent = r.ya ? T('Ya eres vendedor. Escribe tu celular aquí al lado para ver tu link.')
+        : T('¡Listo! En cuanto te aprobemos te llega por correo tu código y tu link.');
+      if (!r.ya) vForm.querySelectorAll('input').forEach((i) => (i.disabled = true));
+      else vBtn.disabled = false;
+    } catch (e) {
+      vMsg.textContent = e.message || T('Ocurrió un error. Intenta de nuevo.');
+      vBtn.disabled = false;
+    }
+  });
+
   /* ---------- herramientas de vendedor ---------- */
   const sCel = $('sCel');
   const baseUrl = location.origin + location.pathname.replace(/index\.html$/, '');
@@ -431,6 +457,11 @@
     $('sProgWrap').hidden = false;
     $('sBar').style.width = Math.min(100, (r.vendidos / r.max) * 100) + '%';
     $('sCount').textContent = T('{a} de {b} boletos vendidos', { a: r.vendidos, b: r.max });
+    const METAS = [[5, 'AirPods 4 o tarjeta Liverpool de $3,000'], [10, 'Dron DJI Mini 4K, Apple Watch SE o KitchenAid'], [15, 'Xbox Series S, Dyson o tarjeta de $10,000'], [20, 'PS5, Switch 2 o iPad'], [50, 'iPhone, Fold, boleto a Israel o MacBook Air']];
+    const sig = METAS.find((m) => r.vendidos < m[0]);
+    let nx = $('sNext');
+    if (!nx) { nx = document.createElement('p'); nx.id = 'sNext'; nx.className = 'small seller-next'; $('sCount').after(nx); }
+    nx.textContent = sig ? T('Te faltan {n} para tu siguiente premio: {p}.', { n: sig[0] - r.vendidos, p: T(sig[1]) }) : T('¡Llegaste a la meta más alta!');
   }
   $('sCopy').onclick = async () => {
     const t = $('sLink').textContent;

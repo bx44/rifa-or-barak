@@ -263,3 +263,15 @@ select option{background:#16130f;color:#fff}
 .wall-ded b{font-weight:500;color:var(--gold)}
 .wall-time{margin:6px 0 0;font-size:12px;color:var(--muted);letter-spacing:.04em}
 #wallMore{margin-top:26px}
+
+/* premios para vendedores */
+.premios-card{margin-top:28px}
+.premios-tabla{display:grid;gap:0;margin:18px 0 10px;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.pr-row{display:grid;grid-template-columns:70px 1fr 1fr;gap:12px;padding:12px 16px;border-top:1px solid var(--line);align-items:center}
+.pr-row:first-child{border-top:0}
+.pr-row b{font-size:24px;font-weight:500;color:var(--gold-hi)}
+.pr-head{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);background:rgba(210,164,92,.06)}
+.premios-reglas{margin:8px 0 0;padding-inline-start:18px}
+.premios-reglas li{margin:4px 0}
+.seller-next{margin:6px 0 0;color:var(--gold-hi)}
+@media (max-width:620px){.pr-row{grid-template-columns:44px 1fr;row-gap:4px}.pr-row span:last-child{grid-column:2;color:var(--muted)}.pr-head{display:none}}
