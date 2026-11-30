@@ -402,7 +402,8 @@
     'iPhone, Fold, boleto a Israel o MacBook Air': ['iPhone, Fold, ticket to Israel or MacBook Air', 'iPhone, Fold, כרטיס לישראל או MacBook Air'],
     'Si quien compró y quien vendió el boleto ganador son la': ['If the buyer and the seller of the winning ticket are the', 'אם הקונה והמוכר של הכרטיס הזוכה הם'],
     'misma persona': ['same person', 'אותו אדם'],
-    ', recibe un solo Mazda 2.': [', they receive only one Mazda 2.', ', הוא מקבל מאזדה 2 אחת בלבד.']
+    ', recibe un solo Mazda 2.': [', they receive only one Mazda 2.', ', הוא מקבל מאזדה 2 אחת בלבד.'],
+    'Medio boleto (solo con tu vendedor): pagas $3,000 y compartes el folio. Si gana, el Mazda 2 se vende y se reparte mitad y mitad.': ['Half ticket (only through your seller): you pay $3,000 and share the ticket number. If it wins, the Mazda 2 is sold and the money is split in half.', 'חצי כרטיס (רק דרך המוכר): משלמים 3,000$ וחולקים את המספר. אם הוא זוכה, המאזדה 2 נמכרת והכסף מתחלק חצי-חצי.']
   };
 
   /* ---------- 3) traducir ---------- */
