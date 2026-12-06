@@ -143,9 +143,9 @@
     'Vende y gana': ['Sell and win', 'מוכרים וזוכים'],
     'Si el boleto que vendiste gana,': ['If the ticket you sold wins,', 'אם הכרטיס שמכרתם זוכה,'],
     'el segundo Mazda 2 es tuyo.': ['the second Mazda 2 is yours.', 'המאזדה 2 השנייה שלכם.'],
-    'Cada vendedor puede vender hasta 50 boletos. Para recibir el premio, el vendedor debe tener su propio boleto liquidado.':
-      ['Each seller can sell up to 50 tickets. To receive the prize, the seller must have their own fully paid ticket.',
-       'כל מוכר יכול למכור עד 50 כרטיסים. כדי לקבל את הפרס, למוכר חייב להיות כרטיס משלו ששולם במלואו.'],
+    'Cada vendedor puede vender hasta 50 boletos. Si tienes tu propio boleto liquidado, te llevas el Mazda 2. Si no tienes boleto propio, te llevas $100,000 pesos.':
+      ['Each seller can sell up to 50 tickets. If you have your own fully paid ticket, you get the Mazda 2. If you don\'t have your own ticket, you get $100,000 pesos.',
+       'כל מוכר יכול למכור עד 50 כרטיסים. אם יש לכם כרטיס משלכם ששולם במלואו, המאזדה 2 שלכם. אם אין לכם כרטיס משלכם, תקבלו 100,000 פסו.'],
     '¿Aún no eres vendedor?': ['Not a seller yet?', 'עדיין לא מוכרים?'],
     'Escríbenos por WhatsApp y te damos de alta. Recibirás tu código y tu link personal: cada boleto que vendas queda a tu nombre.':
       ['Message us on WhatsApp and we will sign you up. You will get your code and personal link: every ticket you sell is recorded under your name.',
@@ -200,6 +200,9 @@
     'para reclamar el premio.': ['to claim the prize.', 'כדי לקבל את הפרס.'],
     'El vendedor ganador deberá tener su propio boleto': ['The winning seller must have their own ticket', 'למוכר הזוכה חייב להיות כרטיס משלו'],
     'para recibir el segundo Mazda 2.': ['to receive the second Mazda 2.', 'כדי לקבל את המאזדה 2 השנייה.'],
+    'Si el vendedor ganador no tiene su propio boleto liquidado, en lugar del Mazda 2 recibe $100,000 MXN.':
+      ['If the winning seller does not have their own fully paid ticket, they receive $100,000 MXN instead of the Mazda 2.',
+       'אם למוכר הזוכה אין כרטיס משלו ששולם במלואו, הוא מקבל 100,000 פסו מקסיקני במקום המאזדה 2.'],
     'Sorteo:': ['Draw:', 'ההגרלה:'],
     '10 de diciembre de 2026': ['December 10, 2026', '10 בדצמבר 2026'],
     'Leer bases completas →': ['Read the full rules →', 'לתקנון המלא ←'],
@@ -212,9 +215,9 @@
        'מיד עם ההרשמה מוקצה לכם מספר: הוא מופיע על המסך ונשלח במייל יחד עם קישור לתשלום. לאחר התשלום תקבלו אישור. אם אינכם מוצאים אותו,'],
     'consulta tus boletos aquí': ['check your tickets here', 'בדקו את הכרטיסים שלכם כאן'],
     '¿Qué significa “dos ganadores”?': ['What does “two winners” mean?', 'מה פירוש „שני זוכים”?'],
-    'Se sortea un solo boleto. Quien lo compró gana un Mazda 2, y la persona que se lo vendió gana otro Mazda 2.':
-      ['A single ticket is drawn. The person who bought it wins a Mazda 2, and the person who sold it to them wins another Mazda 2.',
-       'מוגרל כרטיס אחד בלבד. מי שקנה אותו זוכה במאזדה 2, ומי שמכר לו אותו זוכה במאזדה 2 נוספת.'],
+    'Se sortea un solo boleto. Quien lo compró gana un Mazda 2, y la persona que se lo vendió gana otro Mazda 2 (o $100,000 pesos si no tiene su propio boleto liquidado).':
+      ['A single ticket is drawn. The person who bought it wins a Mazda 2, and the person who sold it to them wins another Mazda 2 (or $100,000 pesos if they don\'t have their own fully paid ticket).',
+       'מוגרל כרטיס אחד בלבד. מי שקנה אותו זוכה במאזדה 2, ומי שמכר לו אותו זוכה במאזדה 2 נוספת (או 100,000 פסו אם אין לו כרטיס משלו ששולם במלואו).'],
     '¿Puedo pagar en efectivo o por transferencia?': ['Can I pay in cash or by bank transfer?', 'אפשר לשלם במזומן או בהעברה בנקאית?'],
     'Sí. Al apartar tu boleto te mostramos los datos para transferir. Para pagar en efectivo, entrégalo a tu vendedor o':
       ['Yes. When you reserve your ticket we show you the transfer details. To pay in cash, give it to your seller or',
