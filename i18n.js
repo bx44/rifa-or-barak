@@ -406,7 +406,8 @@
     'Si quien compró y quien vendió el boleto ganador son la': ['If the buyer and the seller of the winning ticket are the', 'אם הקונה והמוכר של הכרטיס הזוכה הם'],
     'misma persona': ['same person', 'אותו אדם'],
     ', recibe un solo Mazda 2.': [', they receive only one Mazda 2.', ', הוא מקבל מאזדה 2 אחת בלבד.'],
-    'Medio boleto (solo con tu vendedor): pagas $3,000 y compartes el folio. Si gana, el Mazda 2 se vende y se reparte mitad y mitad.': ['Half ticket (only through your seller): you pay $3,000 and share the ticket number. If it wins, the Mazda 2 is sold and the money is split in half.', 'חצי כרטיס (רק דרך המוכר): משלמים 3,000$ וחולקים את המספר. אם הוא זוכה, המאזדה 2 נמכרת והכסף מתחלק חצי-חצי.']
+    'Medio boleto (solo con tu vendedor): pagas $3,000 y compartes el folio. Si gana, el Mazda 2 se vende y se reparte mitad y mitad.': ['Half ticket (only through your seller): you pay $3,000 and share the ticket number. If it wins, the Mazda 2 is sold and the money is split in half.', 'חצי כרטיס (רק דרך המוכר): משלמים 3,000$ וחולקים את המספר. אם הוא זוכה, המאזדה 2 נמכרת והכסף מתחלק חצי-חצי.'],
+    'Si gana un medio boleto con solo una mitad pagada, se entrega solo la mitad del premio: la mitad que se pagó recibe su parte y el vendedor recibe la mitad de su premio.': ['If a half ticket wins with only one half paid, only half of the prize is awarded: the paid half receives its share and the seller receives half of their prize.', 'אם זוכה חצי כרטיס שרק מחציתו שולמה, יינתן רק חצי מהפרס: החצי ששולם מקבל את חלקו, והמוכר מקבל חצי מהפרס שלו.']
   };
 
   /* ---------- 3) traducir ---------- */
