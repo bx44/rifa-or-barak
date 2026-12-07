@@ -131,7 +131,7 @@ async function main(){
     const n=String(out.n).padStart(3,'0');$('num').textContent='Nº '+n;
     $('prize').innerHTML=I[p.i]+'<div class="pt"></div><div class="pd"></div>';
     $('prize').querySelector('.pt').textContent=p.t;$('prize').querySelector('.pd').textContent=p.d;
-    $('reclamar').href='https://wa.me/526572871690?text='+encodeURIComponent('Hola, me gané '+(p.r||'')+' en mi ráscale de Janucá Nº '+n+'.'+(p.dir?'\nMi dirección completa para el envío es: ':''));
+    $('reclamar').href='https://wa.me/526572871690?text='+encodeURIComponent('Hola, me gané '+(p.r||'')+' en mi ráscale de Janucá Nº '+n+'.\nMi ráscale: '+location.href+(p.dir?'\nMi dirección completa para el envío es: ':''));
     const sh=p.w?('¡Me gané '+p.r+' en el ráscale de Janucá de la Gran Rifa Or Barak! 🎁\nEl jueves 10 se rifan 2 Mazda 2 y todavía hay boletos: https://rifa.orbarakmx.com'):('Me llegó un ráscale de Janucá por mi boleto de la Gran Rifa Or Barak 🎁\nEl jueves 10 se rifan 2 Mazda 2 y todavía hay boletos: https://rifa.orbarakmx.com');
     $('compartir').href='https://wa.me/?text='+encodeURIComponent(sh);
     $('cargando').classList.add('hide');$('carta').classList.remove('hide');
