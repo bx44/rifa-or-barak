@@ -114,12 +114,13 @@ function capa(){
 const pt=e=>{const r=cv.getBoundingClientRect();return{x:e.clientX-r.left,y:e.clientY-r.top}};
 function raspar(p){ctx.globalCompositeOperation='destination-out';ctx.lineCap='round';ctx.lineWidth=38;ctx.beginPath();ctx.moveTo((last||p).x,(last||p).y);ctx.lineTo(p.x,p.y);ctx.stroke();last=p}
 function medir(){const d=ctx.getImageData(0,0,cv.width,cv.height).data;let c=0,t=0;for(let i=3;i<d.length;i+=64){t++;if(d[i]===0)c++}const f=c/t;$('prog').style.width=Math.min(100,Math.round(f/.55*100))+'%';if(f>.55)destapar()}
-function destapar(){if(listo)return;listo=true;cv.style.opacity=0;cv.style.pointerEvents='none';$('prog').style.width='100%';store.set(clave,'1');if(win)$('reclamar').classList.remove('hide');$('compartir').classList.remove('hide');$('todo').classList.add('hide')}
+function avisar(){try{if(!TOK)return;fetch('https://script.google.com/macros/s/AKfycbwWEQPMKoBdrx0dzhpzNZ2UAOTTS-ga3-jCmE8n8tQzQiXJrPmnF3zq-TtjjtEqCMNhJA/exec?accion=web&op=januca&t='+encodeURIComponent(TOK),{mode:'no-cors',keepalive:true}).catch(()=>{})}catch(e){}}
+function destapar(){if(listo)return;listo=true;avisar();cv.style.opacity=0;cv.style.pointerEvents='none';$('prog').style.width='100%';store.set(clave,'1');if(win)$('reclamar').classList.remove('hide');$('compartir').classList.remove('hide');$('todo').classList.add('hide')}
 cv.addEventListener('pointerdown',e=>{if(listo)return;ras=true;last=null;try{cv.setPointerCapture(e.pointerId)}catch(_){}raspar(pt(e))});
 cv.addEventListener('pointermove',e=>{if(!ras||listo)return;raspar(pt(e));if(++tick%6===0)medir()});
 const fin=()=>{if(ras){ras=false;last=null;medir()}};cv.addEventListener('pointerup',fin);cv.addEventListener('pointercancel',fin);
 $('todo').addEventListener('click',destapar);
-let win=0;
+let win=0,TOK='';
 async function main(){
   const tok=(new URLSearchParams(location.search).get('c')||'').trim();
   try{
@@ -127,7 +128,7 @@ async function main(){
     const id=hex(await sha('id|'+tok)).slice(0,16),e=DATA[id];if(!e)throw 0;
     const key=await crypto.subtle.importKey('raw',await sha('januca2026|'+tok),'AES-GCM',false,['decrypt']);
     const out=JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:b64d(e[0])},key,b64d(e[1]))));
-    const p=P[out.p];win=p.w;clave='januca_'+id;
+    const p=P[out.p];win=p.w;clave='januca_'+id;TOK=tok;
     const n=String(out.n).padStart(3,'0');$('num').textContent='Nº '+n;
     $('prize').innerHTML=I[p.i]+'<div class="pt"></div><div class="pd"></div>';
     $('prize').querySelector('.pt').textContent=p.t;$('prize').querySelector('.pd').textContent=p.d;
