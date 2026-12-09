@@ -110,26 +110,36 @@
   // página de donadores eso hace ver que la campaña va para atrás justo
   // cuando acaba de lograr algo.
   const METAS = [25, 50, 75, 100, 150, 200, 250, 300, 400, 500, 600, 700, 800, 900, 1000];
+  // Meta para hacer el sorteo: 300 boletos (vendidos y pagados). Mientras no
+  // se llegue, las dos barras se miden contra 300; después, la de vendidos
+  // sigue con las metas de siempre.
+  const META_SORTEO = 300;
   function renderStats(s) {
     stats = s;
     const v = Number(s.vendidos) || 0;
     animateNumber($('cSold'), v);
-    const meta = METAS.find((m) => m > v);
+    const meta = v < META_SORTEO ? META_SORTEO : METAS.find((m) => m > v);
     if (meta) {
       // Un mínimo chico para que con pocos boletos se vea una rayita y no
-      // una barra vacía. Chico a propósito: 4 % se lee como "va empezando",
-      // que es la verdad.
+      // una barra vacía.
       const pct = v ? Math.max(4, 100 * v / meta) : 0;
       $('cBar').style.width = Math.min(100, pct) + '%';
-      $('cLeft').textContent = T('{a} de {b} boletos — próxima meta',
-                                 { a: fmt(v), b: fmt(meta) });
+      $('cLeft').textContent = meta === META_SORTEO
+        ? T('{a} de {b} boletos — meta para hacer el sorteo', { a: fmt(v), b: fmt(meta) })
+        : T('{a} de {b} boletos — próxima meta', { a: fmt(v), b: fmt(meta) });
     } else {
       $('cBar').style.width = '100%';
       $('cLeft').textContent = T('¡Seguimos sumando!');
     }
+    const pg = Number(s.liquidados) || 0;
+    animateNumber($('cPaid'), pg);
+    $('cPaidBar').style.width = Math.min(100, pg ? Math.max(4, 100 * pg / META_SORTEO) : 0) + '%';
+    $('cPaidLeft').textContent = pg < META_SORTEO
+      ? T('{a} de {b} pagados — meta para hacer el sorteo', { a: fmt(pg), b: fmt(META_SORTEO) })
+      : T('¡Llegamos a la meta de boletos pagados!');
   }
   async function loadStats() {
-    if (!HAS_API) { $('cSold').textContent = '0'; $('cLeft').textContent = ''; return; }
+    if (!HAS_API) { $('cSold').textContent = '0'; $('cPaid').textContent = '0'; $('cLeft').textContent = ''; return; }
     try { const s = await apiGet('stats'); if (s.ok) renderStats(s); }
     catch (e) { $('cLeft').textContent = ''; }
   }

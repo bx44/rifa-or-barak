@@ -70,6 +70,7 @@
 
     // ---- contador
     'Boletos vendidos': ['Tickets sold', 'כרטיסים שנמכרו'],
+    'Boletos pagados': ['Tickets paid', 'כרטיסים ששולמו'],
     'Cargando disponibilidad…': ['Loading availability…', 'טוען זמינות…'],
     'Sorteo': ['Draw', 'ההגרלה'],
     '10 DE DICIEMBRE': ['DECEMBER 10', '10 בדצמבר'],
@@ -170,6 +171,9 @@
     ', con opción a meses.': [', installments available.', ', אפשר בתשלומים.'],
     'Próxima meta: {n} boletos': ['Next goal: {n} tickets', 'היעד הבא: {n} כרטיסים'],
     '{a} de {b} boletos — próxima meta': ['{a} of {b} tickets — next goal', '{a} מתוך {b} כרטיסים — היעד הבא'],
+    '{a} de {b} boletos — meta para hacer el sorteo': ['{a} of {b} tickets — goal to hold the draw', '{a} מתוך {b} כרטיסים — היעד לקיום ההגרלה'],
+    '{a} de {b} pagados — meta para hacer el sorteo': ['{a} of {b} paid — goal to hold the draw', '{a} מתוך {b} שולמו — היעד לקיום ההגרלה'],
+    '¡Llegamos a la meta de boletos pagados!': ['We reached the paid-tickets goal!', 'הגענו ליעד הכרטיסים ששולמו!'],
     /* --- compra de varios boletos --- */
     '1 boleto': ['1 ticket', 'כרטיס אחד'],
     '{n} boletos': ['{n} tickets', '{n} כרטיסים'],

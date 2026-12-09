@@ -89,6 +89,8 @@ b,strong{font-weight:500}
 .bar{height:8px;border-radius:6px;background:rgba(255,255,255,.07);overflow:hidden;position:relative}
 .bar-fill{height:100%;width:0;border-radius:6px;background:linear-gradient(90deg,var(--gold-lo),var(--gold),var(--gold-hi));box-shadow:0 0 18px rgba(242,214,160,.6);transition:width 1.6s var(--ease)}
 .counter-main .muted{margin:14px 0 0;letter-spacing:.04em}
+.counter-paid{margin-top:34px;padding-top:28px;border-top:1px solid var(--line-soft)}
+.counter .big.big-sm{font-size:clamp(56px,8vw,96px);margin-bottom:18px}
 .counter-side{text-align:center;border-left:1px solid var(--line-soft);padding-left:48px}
 .date{font-size:clamp(15px,1.6vw,18px);letter-spacing:.22em;margin:0;color:var(--text,#f4efe6);font-weight:400}
 .year{letter-spacing:.4em;color:var(--gold);margin:4px 0 18px;font-size:13px}
