@@ -77,17 +77,8 @@
   })();
   document.getElementById('buyForm').addEventListener('focusin', () => evento('inicio'), { once: true });
 
-  /* ---------- cuenta regresiva ---------- */
-  const target = new Date(C.SORTEO_ISO).getTime();
-  const pad = (n) => String(n).padStart(2, '0');
-  function tick() {
-    let s = Math.max(0, Math.floor((target - Date.now()) / 1000));
-    $('cdD').textContent = pad(Math.floor(s / 86400)); s %= 86400;
-    $('cdH').textContent = pad(Math.floor(s / 3600)); s %= 3600;
-    $('cdM').textContent = pad(Math.floor(s / 60));
-    $('cdS').textContent = pad(s % 60);
-  }
-  tick(); setInterval(tick, 1000);
+  /* ---------- sorteo: se hace al llegar a 300 boletos pagados ----------
+     (antes era una cuenta regresiva al 10 de diciembre; el sorteo se pospuso) */
 
   /* ---------- contador ---------- */
   function animateNumber(el, to) {
@@ -137,6 +128,9 @@
     $('cPaidLeft').textContent = pg < META_SORTEO
       ? T('{a} de {b} pagados — meta para hacer el sorteo', { a: fmt(pg), b: fmt(META_SORTEO) })
       : T('¡Llegamos a la meta de boletos pagados!');
+    const faltan = Math.max(0, META_SORTEO - pg);
+    $('cdFaltan').textContent = fmt(faltan);
+    if (!faltan) $('cdFaltan').nextElementSibling.textContent = T('¡listos!');
   }
   async function loadStats() {
     if (!HAS_API) { $('cSold').textContent = '0'; $('cPaid').textContent = '0'; $('cLeft').textContent = ''; return; }
@@ -463,7 +457,7 @@
     $('sCodeTxt').textContent = T('Tu código: {c}', { c: r.codigo });
     $('sLink').textContent = link;
     $('sWa').href = 'https://wa.me/?text=' + encodeURIComponent(
-      T('Un solo boleto. Dos ganadores. 🚗🚗\nParticipa en la {r}: un Mazda 2 para el comprador y otro para quien vende el boleto ganador. Sorteo 10 de diciembre.\n{l}', { r: T(C.NOMBRE), l: link }));
+      T('Un solo boleto. Dos ganadores. 🚗🚗\nParticipa en la {r}: un Mazda 2 para el comprador y otro para quien vende el boleto ganador. Sorteo al llegar a 300 boletos pagados.\n{l}', { r: T(C.NOMBRE), l: link }));
     $('sProgWrap').hidden = false;
     $('sBar').style.width = Math.min(100, (r.vendidos / r.max) * 100) + '%';
     $('sCount').textContent = T('{a} de {b} boletos vendidos', { a: r.vendidos, b: r.max });

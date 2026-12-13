@@ -74,6 +74,10 @@
     'Cargando disponibilidad…': ['Loading availability…', 'טוען זמינות…'],
     'Sorteo': ['Draw', 'ההגרלה'],
     '10 DE DICIEMBRE': ['DECEMBER 10', '10 בדצמבר'],
+    'AL LLEGAR A 300': ['WHEN WE REACH 300', 'כשנגיע ל־300'],
+    'BOLETOS PAGADOS': ['PAID TICKETS', 'כרטיסים ששולמו'],
+    'faltan': ['to go', 'נותרו'],
+    '¡listos!': ['done!', 'הגענו!'],
     'días': ['days', 'ימים'],
     'horas': ['hours', 'שעות'],
     'min': ['min', 'דק׳'],
@@ -209,6 +213,7 @@
        'אם למוכר הזוכה אין כרטיס משלו ששולם במלואו, הוא מקבל 100,000 פסו מקסיקני במקום המאזדה 2.'],
     'Sorteo:': ['Draw:', 'ההגרלה:'],
     '10 de diciembre de 2026': ['December 10, 2026', '10 בדצמבר 2026'],
+    'al llegar a 300 boletos pagados': ['when we reach 300 paid tickets', 'כשנגיע ל־300 כרטיסים ששולמו'],
     'Leer bases completas →': ['Read the full rules →', 'לתקנון המלא ←'],
 
     // ---- FAQ
@@ -270,9 +275,9 @@
     'Hola, quiero comprar un boleto de la {r} por transferencia.': ['Hi, I would like to buy a ticket for the {r} by bank transfer.', 'שלום, אני רוצה לקנות כרטיס בהעברה בנקאית ({r}).'],
     'Hola, quiero registrarme como vendedor de la {r}.': ['Hi, I would like to sign up as a seller for the {r}.', 'שלום, אני רוצה להירשם כמוכר ({r}).'],
     'Hola, tengo una pregunta sobre la {r}.': ['Hi, I have a question about the {r}.', 'שלום, יש לי שאלה לגבי {r}.'],
-    'Un solo boleto. Dos ganadores. 🚗🚗\nParticipa en la {r}: un Mazda 2 para el comprador y otro para quien vende el boleto ganador. Sorteo 10 de diciembre.\n{l}':
-      ['One ticket. Two winners. 🚗🚗\nJoin the {r}: a Mazda 2 for the buyer and another for whoever sells the winning ticket. Draw on December 10.\n{l}',
-       'כרטיס אחד. שני זוכים. 🚗🚗\n{r}: מאזדה 2 לקונה ועוד אחת למי שמכר את הכרטיס הזוכה. ההגרלה ב־10 בדצמבר.\n{l}'],
+    'Un solo boleto. Dos ganadores. 🚗🚗\nParticipa en la {r}: un Mazda 2 para el comprador y otro para quien vende el boleto ganador. Sorteo al llegar a 300 boletos pagados.\n{l}':
+      ['One ticket. Two winners. 🚗🚗\nJoin the {r}: a Mazda 2 for the buyer and another for whoever sells the winning ticket. The draw happens when we reach 300 paid tickets.\n{l}',
+       'כרטיס אחד. שני זוכים. 🚗🚗\n{r}: מאזדה 2 לקונה ועוד אחת למי שמכר את הכרטיס הזוכה. ההגרלה תתקיים כשנגיע ל־300 כרטיסים ששולמו.\n{l}'],
     'Gran Rifa Or Barak 2026 ': ['Or Barak Grand Raffle 2026 ', 'ההגרלה הגדולה של אור ברק 2026 '],
     'Permiso SEGOB: {p}': ['SEGOB permit: {p}', 'היתר SEGOB: {p}'],
 
@@ -290,6 +295,7 @@
     'Pagado': ['Paid', 'שולם'],
     'Tu boleto ya está liquidado. ¡Mucha suerte!': ['Your ticket is fully paid. Good luck!', 'הכרטיס שלכם שולם במלואו. בהצלחה!'],
     'Ya participas en el sorteo del 10 de diciembre de 2026.': ['You are in the draw on December 10, 2026.', 'אתם משתתפים בהגרלה ב־10 בדצמבר 2026.'],
+    'Ya participas en el sorteo.': ['You are in the draw.', 'אתם משתתפים בהגרלה.'],
     'Elige cómo quieres pagar. Tu boleto participa cuando quede liquidado antes del sorteo.': ['Choose how you want to pay. Your ticket enters the draw once it is fully paid before the draw date.', 'בחרו איך לשלם. הכרטיס משתתף בהגרלה כשהוא משולם במלואו לפני מועד ההגרלה.'],
     'Tarjeta': ['Card', 'כרטיס אשראי'],
     'Pago seguro con Stripe. Puedes pagar a meses con tarjeta de crédito participante. Se registra al instante.': ['Secure payment with Stripe. Installments available with participating credit cards. Recorded instantly.', 'תשלום מאובטח עם Stripe. אפשר לשלם בתשלומים בכרטיסי אשראי משתתפים. נרשם מיד.'],
@@ -339,12 +345,14 @@
     'Elegir cómo aparezco en el muro': ['Choose how I appear on the wall', 'בחירת אופן ההופעה על הקיר'],
     'Consultar con otros datos': ['Search with other details', 'בדיקה עם פרטים אחרים'],
     'Sorteo: 10 de diciembre de 2026': ['Draw: December 10, 2026', 'ההגרלה: 10 בדצמבר 2026'],
+    'Sorteo al llegar a 300 boletos pagados': ['Draw when we reach 300 paid tickets', 'ההגרלה כשנגיע ל־300 כרטיסים ששולמו'],
 
     // ---- gracias.html
     'Confirmando tu pago…': ['Confirming your payment…', 'מאשר את התשלום…'],
     'Esto toma unos segundos.': ['This takes a few seconds.', 'זה לוקח כמה שניות.'],
     'Volver al inicio': ['Back to home', 'חזרה לדף הבית'],
     'Sorteo: 10 de diciembre de 2026 · OR BARAK': ['Draw: December 10, 2026 · OR BARAK', 'ההגרלה: 10 בדצמבר 2026 · אור ברק'],
+    'Sorteo al llegar a 300 boletos pagados · OR BARAK': ['Draw when we reach 300 paid tickets · OR BARAK', 'ההגרלה כשנגיע ל־300 כרטיסים ששולמו · אור ברק'],
     '¡Ya tengo mi boleto de la {r}! Un solo boleto, dos ganadores: dos Mazda 2. {l}': ['I got my ticket for the {r}! One ticket, two winners: two Mazda 2 cars. {l}', 'קניתי כרטיס! {r} – כרטיס אחד, שני זוכים: שתי מאזדה 2. {l}'],
     '¡Gracias por tu compra!': ['Thank you for your purchase!', 'תודה על הרכישה!'],
     'Tu pago fue recibido. Te enviaremos tus números de boleto por correo.': ['Your payment was received. We will email you your ticket numbers.', 'התשלום התקבל. נשלח לכם את מספרי הכרטיסים במייל.'],

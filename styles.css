@@ -277,3 +277,4 @@ select option{background:#16130f;color:#fff}
 .premios-reglas li{margin:4px 0}
 .seller-next{margin:6px 0 0;color:var(--gold-hi)}
 @media (max-width:620px){.pr-row{grid-template-columns:44px 1fr;row-gap:4px}.pr-row span:last-child{grid-column:2;color:var(--muted)}.pr-head{display:none}}
+.countdown .faltan{min-width:120px}

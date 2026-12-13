@@ -113,7 +113,7 @@
         (b.muroUrl ? '<a class="btn btn-ghost btn-block btn-sm" href="' + esc(b.muroUrl) + '">' + T('Elegir cómo aparezco en el muro') + '</a>' : '') +
         '</div></div>';
     });
-    h += '<p class="small"><a href="#" id="otra">' + T('Consultar con otros datos') + '</a> · ' + T('Sorteo: 10 de diciembre de 2026') + '</p>';
+    h += '<p class="small"><a href="#" id="otra">' + T('Consultar con otros datos') + '</a> · ' + T('Sorteo al llegar a 300 boletos pagados') + '</p>';
     $('res').innerHTML = h; $('res').hidden = false;
     $('otra').addEventListener('click', (e) => { e.preventDefault(); $('res').hidden = true; $('f').hidden = false; $('lead').textContent = T('Escribe el celular y el correo con los que se registró tu boleto.'); });
   }

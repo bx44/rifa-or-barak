@@ -111,7 +111,7 @@
 
     if (!(total > 0)) {
       $('lead').textContent = T('Tus boletos ya están liquidados. ¡Mucha suerte!');
-      h += '<div class="card paid"><div class="big">✓</div><p>' + T('Ya participas en el sorteo del 10 de diciembre de 2026.') + '</p></div>';
+      h += '<div class="card paid"><div class="big">✓</div><p>' + T('Ya participas en el sorteo.') + '</p></div>';
       $('app').innerHTML = h; $('app').hidden = false; return;
     }
 
@@ -161,7 +161,7 @@
       '<div class="amt"><span class="muted">' + T(r.saldo > 0 ? (r.pagado > 0 ? 'Te falta pagar' : 'Total a pagar') : 'Pagado') + '</span><b>' + money(r.saldo > 0 ? r.saldo : r.pagado) + '</b></div></div>';
     if (!(r.saldo > 0)) {
       $('lead').textContent = T('Tu boleto ya está liquidado. ¡Mucha suerte!');
-      h += '<div class="card paid"><div class="big">✓</div><p>' + T('Ya participas en el sorteo del 10 de diciembre de 2026.') + '</p></div>';
+      h += '<div class="card paid"><div class="big">✓</div><p>' + T('Ya participas en el sorteo.') + '</p></div>';
     } else {
       $('lead').textContent = T('Elige cómo quieres pagar. Tu boleto participa cuando quede liquidado antes del sorteo.');
       if (r.tarjetaUrl) h += '<div class="card opt"><h2>' + T('Tarjeta') + '</h2><p>' + T('Pago seguro con Stripe. Puedes pagar a meses con tarjeta de crédito participante. Se registra al instante.') + '</p>' +
