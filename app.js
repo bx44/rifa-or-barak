@@ -109,7 +109,9 @@
     stats = s;
     const v = Number(s.vendidos) || 0;
     animateNumber($('cSold'), v);
-    const meta = v < META_SORTEO ? META_SORTEO : METAS.find((m) => m > v);
+    // Ya no se muestran metas después de 300 (pedido de Jonathan 15/dic):
+    // al pasar 300 la barra queda llena y dice "¡Seguimos sumando!".
+    const meta = v < META_SORTEO ? META_SORTEO : null;
     if (meta) {
       // Un mínimo chico para que con pocos boletos se vea una rayita y no
       // una barra vacía.
