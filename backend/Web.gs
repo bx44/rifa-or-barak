@@ -227,10 +227,10 @@ function webConCompartir_(html, correoVendedor) {
     const link = webLinkVendedor_(codigo);
     const textoWa = 'Un solo boleto. Dos ganadores. 🚗🚗\n' +
       'Participa en la ' + NOMBRE_RIFA + ': un Mazda 2 para el comprador y otro Mazda 2 para quien vende el boleto ganador. ' +
-      'Sorteo 10 de diciembre.\n' + link;
+      'Sorteo al llegar a 300 boletos pagados.\n' + link;
     const wa = 'https://wa.me/?text=' + encodeURIComponent(textoWa);
     const poster = function (n, alt) {
-      const src = WEB_SITIO_URL + 'assets/poster-' + n + '.jpg';
+      const src = WEB_SITIO_URL + 'assets/poster-' + n + '.jpg?v=20261219';
       return '<td style="padding:4px;width:33%" valign="top"><a href="' + src + '" target="_blank">' +
         '<img src="' + src + '" alt="' + alt + '" width="160" style="display:block;width:100%;max-width:160px;height:auto;border-radius:8px;border:1px solid #5a4526"></a>' +
         '<div style="font-size:11px;color:#a59c8f;text-align:center;padding-top:4px"><a href="' + src + '" target="_blank" style="color:#d2a45c">Descargar</a></div></td>';
@@ -479,7 +479,7 @@ function webConCompartirComprador_(html, correoComprador) {
     if (correo && buscarVendedorPorCorreo_(correo)) return webConCompartir_(html, correo);
     const textoWa = 'Un solo boleto. Dos ganadores. 🚗🚗\n' +
       'Ya tengo mi boleto de la ' + NOMBRE_RIFA + ': un Mazda 2 para el comprador y otro para quien vende el boleto ganador. ' +
-      'Sorteo 10 de diciembre.\n' + WEB_SITIO_URL;
+      'Sorteo al llegar a 300 boletos pagados.\n' + WEB_SITIO_URL;
     const wa = 'https://wa.me/?text=' + encodeURIComponent(textoWa);
     const waVendedor = 'https://wa.me/' + WHATSAPP_ADMIN + '?text=' + encodeURIComponent('Hola, quiero registrarme como vendedor de la ' + NOMBRE_RIFA + '.');
     const btn = function (href, texto, solido) {
